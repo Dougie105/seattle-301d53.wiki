@@ -15,3 +15,7 @@ AWS search on Indeed has over 6300 job postings.
 
 How do you govern who does what on AWS 
 Know which commands delete your database and then don't do those.
+
+Never put your AWS keys in your code!
+Also look up Cloud Practicioner
+
